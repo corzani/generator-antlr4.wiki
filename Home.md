@@ -1,8 +1,8 @@
-Welcome to the generator-antlr4 wiki!
+# AntLR 4 Javascript Project Generator (using Yeoman)
 
 This project is intended to be a simple example of using ANTLR 4 library within a web page or as a Node.js module.
 
-#Requirements
+##Requirements
 * Yeoman has to be installed and contain antlr4.
 * Webpack has to be installed
 
@@ -13,14 +13,14 @@ npm install -g webpack
 
 ```
 
-#Usage
+##Usage
 Executing the following command will create a new project in the current folder:
 ```sh
 yo antlr4
 ```
 Yeoman will retrieve automatically the dependencies via npm.
 
-# Code generation
+## Code generation
 On the project root:
 ```sh
 webpack
